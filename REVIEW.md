@@ -9,7 +9,7 @@ The following issues should be addressed before this pull request is approved.
 ## 1. Critical – Hardcoded API Key
 
 ```python
-API_KEY = "sk_live_xxxxxxxxxxxxxxxxxxxxxxxxx"
+API_KEY = "YOUR_PRODUCTION_API_KEY"
 ```
 
 ### Problem
